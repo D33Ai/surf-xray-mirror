@@ -1,0 +1,14 @@
+.env
+.env.*
+*.pem
+*.key
+*.p12
+__pycache__/
+.venv/
+source_original/
+deliverables/
+*.mp4
+*.mov
+*.log
+*.zip
+.DS_Store

@@ -1,0 +1,29 @@
+{
+  "model": "2D inviscid incompressible streamfunction Laplace solve",
+  "solver_shape": [
+    273,
+    481
+  ],
+  "display_shape": [
+    145,
+    321
+  ],
+  "unknown_count": 123910,
+  "residual_relative_l2": 3.8019622622510986e-15,
+  "residual_max": 5.275069270282984e-11,
+  "divergence_max_away_from_body": 9.43689570931383e-15,
+  "streamline_count": 22,
+  "points_per_streamline": 512,
+  "streamline_board_intersections": 0,
+  "minimum_streamline_clearance": 0.0043241514288560046,
+  "incoming_velocity": [
+    -1,
+    0
+  ],
+  "source_time_or_speed_calibration": false,
+  "limits": [
+    "No viscosity or turbulent wake",
+    "No free-surface, spray, waves, or underside pressure",
+    "Not calibrated to real-world water speed or board pose"
+  ]
+}
